@@ -13,7 +13,7 @@ inherits the same conventions.
 Copy the skills you want into your Flutter project:
 
 ```bash
-git clone https://github.com/REPLACE_ME/flutter-claude-skills.git /tmp/fcs
+git clone https://github.com/farhansadikgalib/flutter-claude-skills.git /tmp/fcs
 mkdir -p .claude/skills
 cp -r /tmp/fcs/skills/flutter-widget-perf .claude/skills/
 cp -r /tmp/fcs/skills/async-ui-states    .claude/skills/
