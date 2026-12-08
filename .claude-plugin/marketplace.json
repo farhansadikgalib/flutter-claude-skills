@@ -1,0 +1,31 @@
+{
+  "name": "flutter-claude-skills",
+  "owner": {
+    "name": "farhansadikgalib"
+  },
+  "metadata": {
+    "description": "Flutter conventions for Claude, with scripts that check them"
+  },
+  "plugins": [
+    {
+      "name": "flutter-core",
+      "source": "./plugins/flutter-core",
+      "description": "Flutter performance, UX, architecture, release and migration skills. Works with any state library."
+    },
+    {
+      "name": "flutter-bloc",
+      "source": "./plugins/flutter-bloc",
+      "description": "Bloc conventions. Install one state library only."
+    },
+    {
+      "name": "flutter-getx",
+      "source": "./plugins/flutter-getx",
+      "description": "GetX conventions. Install one state library only."
+    },
+    {
+      "name": "flutter-riverpod",
+      "source": "./plugins/flutter-riverpod",
+      "description": "Riverpod conventions. Install one state library only."
+    }
+  ]
+}
