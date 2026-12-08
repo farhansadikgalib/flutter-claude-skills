@@ -1,0 +1,6 @@
+{
+  "name": "flutter-bloc",
+  "version": "1.0.0",
+  "description": "Bloc conventions. Install one state library only.",
+  "license": "MIT"
+}

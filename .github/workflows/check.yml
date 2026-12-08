@@ -1,0 +1,24 @@
+name: check
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: '0 6 * * 1' # weekly, to notice when a new release breaks an example
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+      - run: python3 tools/check.py
+      - working-directory: examples
+        run: |
+          flutter pub upgrade
+          dart run build_runner build
+          flutter analyze
+          flutter test --exclude-tags golden
